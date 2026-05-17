@@ -1,0 +1,739 @@
+[
+  {
+    "query": "excited",
+    "relevant_ids": [
+      "sticker:1630841254575080004",
+      "sticker:2193800188773011896",
+      "sticker:2643337197121437706",
+      "sticker:5091430777309102619",
+      "sticker:5103119054063796920",
+      "sticker:5274176490383100369",
+      "sticker:5773875877775411911",
+      "sticker:5938490197430766465",
+      "sticker:5960880111052917681",
+      "sticker:6118153043109216900",
+      "sticker:6185847366986237559",
+      "sticker:6287531941784715775",
+      "sticker:6332501202856578668"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 13,
+    "manual_idx": 1
+  },
+  {
+    "query": "dancing",
+    "relevant_ids": [
+      "sticker:1405493022157701125",
+      "sticker:2193800188773011896",
+      "sticker:3212654065896921380",
+      "sticker:5168389994183656137",
+      "sticker:5386496297559672014",
+      "sticker:5420121639469718659",
+      "sticker:5899831836749598966",
+      "sticker:5938265192684063360",
+      "sticker:6001156815411221762",
+      "sticker:6158696834303790838",
+      "sticker:6163215547921073879",
+      "sticker:6262714383797848344",
+      "sticker:884547634143000482"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 13,
+    "manual_idx": 2
+  },
+  {
+    "query": "what?",
+    "relevant_ids": [
+      "sticker:1269403972611866902",
+      "sticker:1592756632805186062",
+      "sticker:5217666141085777105",
+      "sticker:5918108065055378603",
+      "sticker:5918223801539103924",
+      "sticker:6296394370576812505",
+      "sticker:773947703670341876",
+      "sticker:939064079232794822"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 8,
+    "manual_idx": 3
+  },
+  {
+    "query": "thumbs up",
+    "relevant_ids": [
+      "sticker:1001242763158618196",
+      "sticker:1220028319907447601",
+      "sticker:1269403972611866955",
+      "sticker:1269403972611867031",
+      "sticker:1360886329340073282",
+      "sticker:1360886329340073288",
+      "sticker:1391391008142393365",
+      "sticker:1833747660100599879",
+      "sticker:2267317642194845814",
+      "sticker:331131228218459321",
+      "sticker:365630041922470423",
+      "sticker:4096777232716922896",
+      "sticker:499916253176007558",
+      "sticker:5122894659747578197",
+      "sticker:5199486072802776012",
+      "sticker:5413385090640120944",
+      "sticker:5451857505007185450",
+      "sticker:5699587456249102344",
+      "sticker:5917795060723747611",
+      "sticker:5958821670666899521",
+      "sticker:6080249269527250394",
+      "sticker:6196982121240726492",
+      "sticker:64462283677368564",
+      "sticker:939064079232794738"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 24,
+    "manual_idx": 4
+  },
+  {
+    "query": "cute",
+    "relevant_ids": [
+      "sticker:1220028319907448459",
+      "sticker:1833563040931381719",
+      "sticker:2157482469304041497",
+      "sticker:2182516944614195333",
+      "sticker:5348287765983279456",
+      "sticker:5384608625073334226",
+      "sticker:5902138311496961471",
+      "sticker:6008122006824815192",
+      "sticker:6203876175110997904",
+      "sticker:6316681975016983451"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 10,
+    "manual_idx": 5
+  },
+  {
+    "query": "unbelievable",
+    "relevant_ids": [
+      "sticker:1017943490086044330",
+      "sticker:1592756632805186585",
+      "sticker:1833563040931381765",
+      "sticker:289608858790265564",
+      "sticker:4929254800782000444",
+      "sticker:5168385974094267164",
+      "sticker:5647518987899109387",
+      "sticker:6048747982218594945",
+      "sticker:614222774784754205",
+      "sticker:623048868153525379",
+      "sticker:637693903474000019"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 11,
+    "manual_idx": 6
+  },
+  {
+    "query": "happy",
+    "relevant_ids": [
+      "sticker:105996717668698236",
+      "sticker:1220028319907447341",
+      "sticker:1220028319907447447",
+      "sticker:1307127503596290088",
+      "sticker:1391391008142393363",
+      "sticker:1630841254575080004",
+      "sticker:2157482469304041485",
+      "sticker:2193800188773011871",
+      "sticker:273008397874367890",
+      "sticker:365630041922470381",
+      "sticker:365630041922470389",
+      "sticker:4110987462728221300",
+      "sticker:4949723365079253635",
+      "sticker:5003937646334968854",
+      "sticker:5091430777309102619",
+      "sticker:5168389994183656137",
+      "sticker:5228712307344819910",
+      "sticker:5341661468964169965",
+      "sticker:541175087705890620",
+      "sticker:5451849821310693879",
+      "sticker:577913907243385218",
+      "sticker:5793919102871409797",
+      "sticker:5852718192996126562",
+      "sticker:5855039412366217922",
+      "sticker:5893293483480846389",
+      "sticker:5902138311496961471",
+      "sticker:5918135685990059497",
+      "sticker:5938265192684063360",
+      "sticker:5938490197430766465",
+      "sticker:5967572172611258871",
+      "sticker:5972058394800950772",
+      "sticker:5974187517463759825",
+      "sticker:6008122006824815192",
+      "sticker:6017056805815849715",
+      "sticker:6087079594672785278",
+      "sticker:6118153043109216900",
+      "sticker:6120476126495113739",
+      "sticker:6158696834303790838",
+      "sticker:6159008047634055674",
+      "sticker:6206232389874617192",
+      "sticker:6287531941784715775",
+      "sticker:6294120125264038293",
+      "sticker:6316681975016983451",
+      "sticker:6316762003142611706",
+      "sticker:773947703670342216"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 45,
+    "manual_idx": 7
+  },
+  {
+    "query": "speechless",
+    "relevant_ids": [
+      "sticker:1833563040931381715",
+      "sticker:289608858790265564",
+      "sticker:5120670772926349559",
+      "sticker:5168385974094267164",
+      "sticker:5307796661152533370",
+      "sticker:5407007274658960437",
+      "sticker:5947465111416343448",
+      "sticker:5985524770836320062",
+      "sticker:6176811249716695206",
+      "sticker:6316597832312685167"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 10,
+    "manual_idx": 8
+  },
+  {
+    "query": "hehehe",
+    "relevant_ids": [
+      "sticker:1220028319907447445",
+      "sticker:1592756632805186051",
+      "sticker:1833563040931381722",
+      "sticker:1833747660100599875",
+      "sticker:5012693139031327649",
+      "sticker:5152322998270690365",
+      "sticker:5404427644286540616",
+      "sticker:541175087705890620",
+      "sticker:5764919707027115028",
+      "sticker:5791831886204505987",
+      "sticker:5857409860651452966",
+      "sticker:5913347312851095087",
+      "sticker:6041897724129839930",
+      "sticker:6086783452382757374",
+      "sticker:6159008047634055674",
+      "sticker:6287180600575005606",
+      "sticker:680995145276981343",
+      "sticker:765673509304140462",
+      "sticker:816099496260796813"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 19,
+    "manual_idx": 9
+  },
+  {
+    "query": "sweating",
+    "relevant_ids": [
+      "sticker:1360886329340072538",
+      "sticker:5116630553025577257",
+      "sticker:5260334510867763449",
+      "sticker:5999165891911094071",
+      "sticker:6141056016344680899",
+      "sticker:6145640855278455717",
+      "sticker:6296067454846109829",
+      "sticker:6330054437297456413",
+      "sticker:6336920771448800414"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 9,
+    "manual_idx": 10
+  },
+  {
+    "query": "you got it",
+    "relevant_ids": [
+      "sticker:1017943490086044336",
+      "sticker:1220028319907447601",
+      "sticker:1833563040931381752",
+      "sticker:3212654065896920972",
+      "sticker:5854781082968265235",
+      "sticker:6032801657706777106",
+      "sticker:6158759497876638092",
+      "sticker:6334772832534266436",
+      "sticker:884547634143002346"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 9,
+    "manual_idx": 11
+  },
+  {
+    "query": "lmao",
+    "relevant_ids": [
+      "sticker:1052321353216032834",
+      "sticker:1220028319907447048",
+      "sticker:1391391008142393345",
+      "sticker:1494180970083909751",
+      "sticker:1630841254575079641",
+      "sticker:1630841254575079656",
+      "sticker:1833747660100599883",
+      "sticker:5096369019036894340",
+      "sticker:5143615205481120075",
+      "sticker:5226746994734674777",
+      "sticker:5341642983424927180",
+      "sticker:5453986301252482012",
+      "sticker:5886303660429806412",
+      "sticker:5999301763201503283",
+      "sticker:6059824861788767346",
+      "sticker:608645201405149638",
+      "sticker:6159050451846169297",
+      "sticker:6228825811932152690",
+      "sticker:6253474530459649303",
+      "sticker:6255818959833008280",
+      "sticker:6332212714198271277",
+      "sticker:650673243102904619",
+      "sticker:750766425144033659",
+      "sticker:919985748604617720"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 24,
+    "manual_idx": 12
+  },
+  {
+    "query": "zen",
+    "relevant_ids": [
+      "sticker:1307127503596290114",
+      "sticker:170087581164242210",
+      "sticker:1833563040931381724",
+      "sticker:1833747660100599908",
+      "sticker:2193800188773011470",
+      "sticker:5168185068409062171",
+      "sticker:5823495132434926545",
+      "sticker:5956351347212160252",
+      "sticker:6093709825881933338",
+      "sticker:622308136618819716",
+      "sticker:884547634143000491"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 11,
+    "manual_idx": 13
+  },
+  {
+    "query": "scared",
+    "relevant_ids": [
+      "sticker:1360886329340072538",
+      "sticker:1360886329340072757",
+      "sticker:1391391008142393347",
+      "sticker:182751983726232083",
+      "sticker:3212654065896919672",
+      "sticker:4938678500195304002",
+      "sticker:5116630553025577257",
+      "sticker:6080264688459843547",
+      "sticker:6185847366986237559",
+      "sticker:6186144101981750848",
+      "sticker:6242303384947262864"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 11,
+    "manual_idx": 14
+  },
+  {
+    "query": "let me think",
+    "relevant_ids": [
+      "sticker:1006523975204864007",
+      "sticker:1187021629381674816",
+      "sticker:1833747660100599936",
+      "sticker:2011690508815958074",
+      "sticker:234944112774611771",
+      "sticker:6296222108028504599",
+      "sticker:6296363549891495290",
+      "sticker:669505506464759889",
+      "sticker:773947703670341890"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 9,
+    "manual_idx": 15
+  },
+  {
+    "query": "feeling down",
+    "relevant_ids": [
+      "sticker:1017943490086044349",
+      "sticker:1471004892762996804",
+      "sticker:1833563040931381715",
+      "sticker:1833563040931381758",
+      "sticker:3212654065896919669",
+      "sticker:4938634738773525128",
+      "sticker:5816832302424004647",
+      "sticker:5852839306778905989",
+      "sticker:5875303828277955411",
+      "sticker:6057708765761765997",
+      "sticker:6208373680179776736",
+      "sticker:6271296235261395872"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 12,
+    "manual_idx": 16
+  },
+  {
+    "query": "oh no",
+    "relevant_ids": [
+      "sticker:1360886329340072757",
+      "sticker:1833563040931381765",
+      "sticker:2562980648230846730",
+      "sticker:5368496420334617570",
+      "sticker:541175087705890634",
+      "sticker:5456543331506986617",
+      "sticker:5458764585513270764",
+      "sticker:5999165891911094071",
+      "sticker:6118661790575363073",
+      "sticker:6143324862883562902",
+      "sticker:6217630657552582289",
+      "sticker:669505506464759866"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 12,
+    "manual_idx": 17
+  },
+  {
+    "query": ":d",
+    "relevant_ids": [
+      "sticker:1307127503596290146",
+      "sticker:1391391008142393366",
+      "sticker:2157482469304041485",
+      "sticker:575666406691967059",
+      "sticker:5809799014303927378",
+      "sticker:6008122006824815192",
+      "sticker:6086783452382757374",
+      "sticker:6316579930888995554"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 8,
+    "manual_idx": 18
+  },
+  {
+    "query": "emotionless",
+    "relevant_ids": [
+      "sticker:1102348238926643205",
+      "sticker:1833563040931381715",
+      "sticker:289608858790265564",
+      "sticker:5012911314780029638",
+      "sticker:5825492498385998298",
+      "sticker:5947465111416343448",
+      "sticker:5967762602871231222",
+      "sticker:6141038905194972418",
+      "sticker:645507140475158783"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 9,
+    "manual_idx": 19
+  },
+  {
+    "query": "sigh",
+    "relevant_ids": [
+      "sticker:1017943490086044352",
+      "sticker:1043703381077524727",
+      "sticker:1043703381077524734",
+      "sticker:1833563040931381715",
+      "sticker:2157482469304041497",
+      "sticker:3212654065896919669",
+      "sticker:4938634738773525128",
+      "sticker:5307603537948069491",
+      "sticker:5875303828277955411",
+      "sticker:5902399582947511845",
+      "sticker:5904737114603392552",
+      "sticker:6293838006042233768",
+      "sticker:680995145276981343"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 13,
+    "manual_idx": 20
+  },
+  {
+    "query": "hehehehe",
+    "relevant_ids": [
+      "sticker:1220028319907447445",
+      "sticker:1307127503596290066",
+      "sticker:1360886329340072542",
+      "sticker:1833747660100599875",
+      "sticker:2193800188773011752",
+      "sticker:2879204968382857236",
+      "sticker:5168392846041940694",
+      "sticker:5199486072802776012",
+      "sticker:5453986301252482012",
+      "sticker:5764919707027115028",
+      "sticker:5798532275704433080",
+      "sticker:5902179835240779496",
+      "sticker:622308136618819716",
+      "sticker:645507140475158745"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 14,
+    "manual_idx": 21
+  },
+  {
+    "query": "shy",
+    "relevant_ids": [
+      "sticker:1126736944429007053",
+      "sticker:1833563040931381722",
+      "sticker:1833563040931381735",
+      "sticker:2182516944614195261",
+      "sticker:2211893026270216218",
+      "sticker:3244926458748993621",
+      "sticker:359258651212383475",
+      "sticker:5152322998270690365",
+      "sticker:5167970285684523595",
+      "sticker:5222427889722463681",
+      "sticker:5863706381491637968",
+      "sticker:5892986212930556325",
+      "sticker:6134419243900343437",
+      "sticker:6143324862883562902",
+      "sticker:6318974035854100168",
+      "sticker:645507140475158745"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 16,
+    "manual_idx": 22
+  },
+  {
+    "query": "confused",
+    "relevant_ids": [
+      "sticker:1592756632805186062",
+      "sticker:1630841254575079632",
+      "sticker:2011690508815958074",
+      "sticker:365630041922470457",
+      "sticker:5161376900999808109",
+      "sticker:5217666141085777105",
+      "sticker:5314407964440794292",
+      "sticker:5465545351031172527",
+      "sticker:5886520496148713233",
+      "sticker:5924616383617829814",
+      "sticker:6082388820370653725",
+      "sticker:6143179525485233903",
+      "sticker:6206232389874617192",
+      "sticker:645507140475158764"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 14,
+    "manual_idx": 23
+  },
+  {
+    "query": "relax",
+    "relevant_ids": [
+      "sticker:170087581164242210",
+      "sticker:1833747660100599908",
+      "sticker:2193800188773011470",
+      "sticker:575666406691967445",
+      "sticker:5823495132434926545",
+      "sticker:5917981522433937575",
+      "sticker:5938265192684063360",
+      "sticker:6041897724129839930"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 8,
+    "manual_idx": 24
+  },
+  {
+    "query": "eating",
+    "relevant_ids": [
+      "sticker:2193800188773013007",
+      "sticker:238234019068655424",
+      "sticker:5289672693732349888",
+      "sticker:5440500112532972502",
+      "sticker:5864104271556906185",
+      "sticker:6073242167822780884",
+      "sticker:6154476079747697214",
+      "sticker:6239761807985084467",
+      "sticker:6318974035854100168"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 9,
+    "manual_idx": 25
+  },
+  {
+    "query": "pepe",
+    "relevant_ids": [
+      "sticker:1405493022157701125",
+      "sticker:186649756741665162",
+      "sticker:273008397874367890",
+      "sticker:273008397874367917",
+      "sticker:441671243897241910",
+      "sticker:441671243897241939",
+      "sticker:5062125214721114434",
+      "sticker:569118802063655903",
+      "sticker:569118802063656024",
+      "sticker:5798450125864962790",
+      "sticker:5859685944210230134",
+      "sticker:6039668653283084933"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 12,
+    "manual_idx": 26
+  },
+  {
+    "query": "uncertain",
+    "relevant_ids": [
+      "sticker:4929498810758988185",
+      "sticker:5226527551970612153",
+      "sticker:5364248165102918884",
+      "sticker:541175087705890634",
+      "sticker:6046468071843957434",
+      "sticker:6091277023261492067",
+      "sticker:6097967710430302298",
+      "sticker:6208373680179776736",
+      "sticker:6241997016340103951"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 9,
+    "manual_idx": 27
+  },
+  {
+    "query": "heart",
+    "relevant_ids": [
+      "sticker:1017943490086044346",
+      "sticker:1196171713608417575",
+      "sticker:164681291080400937",
+      "sticker:3212654065896920973",
+      "sticker:4902568730157908514",
+      "sticker:5003937646334968854",
+      "sticker:5167932180734673468",
+      "sticker:526235993154519673",
+      "sticker:5821421762742587183",
+      "sticker:5974187517463759825",
+      "sticker:6032801657706777106",
+      "sticker:6041915750107580802",
+      "sticker:6271301947567900299",
+      "sticker:6316400822162817903"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 14,
+    "manual_idx": 28
+  },
+  {
+    "query": "go away",
+    "relevant_ids": [
+      "sticker:1017943490086044341",
+      "sticker:1360886329340073290",
+      "sticker:182751983726232083",
+      "sticker:3545395176706933400",
+      "sticker:5264731496521928466",
+      "sticker:5852535798619967432",
+      "sticker:5854716692818561417",
+      "sticker:6197145080889868995"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 8,
+    "manual_idx": 29
+  },
+  {
+    "query": "pikachu",
+    "relevant_ids": [
+      "sticker:1017943490086044336",
+      "sticker:1017943490086044338",
+      "sticker:1017943490086044340",
+      "sticker:1017943490086044342",
+      "sticker:1017943490086044345",
+      "sticker:1017943490086044348",
+      "sticker:1017943490086044350",
+      "sticker:1017943490086044351",
+      "sticker:1017943490086044352",
+      "sticker:1017943490086044354",
+      "sticker:1899549922034712764",
+      "sticker:6320971380330333531",
+      "sticker:680995145276981343"
+    ],
+    "query_type": "sticker_label",
+    "n_relevant": 13,
+    "manual_idx": 30
+  },
+  {
+    "query": "current medscape cme",
+    "ocr_text": "KEEPING CURRENT CME EDUCATION Medscape",
+    "relevant_ids": [
+      "postcard:007709058_1"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 31
+  },
+  {
+    "query": "card myawvunnem9h traiielazers",
+    "ocr_text": "TRAIIELAZERS MYAWVUNNEM9H",
+    "relevant_ids": [
+      "postcard:001604165_1"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 32
+  },
+  {
+    "query": "pea little little",
+    "ocr_text": "Welcone LITTLE little PEA",
+    "relevant_ids": [
+      "postcard:005870501_3"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 33
+  },
+  {
+    "query": "chemical trained first",
+    "ocr_text": "SAFETY FIRST 4 2 3 A CHEMICAL TRAINED",
+    "relevant_ids": [
+      "postcard:008635465_2"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 34
+  },
+  {
+    "query": "ultimatecollectikn album eurythmics",
+    "ocr_text": "EURYTHMICS ULTIMATECOLLECTIKN",
+    "relevant_ids": [
+      "postcard:005522117_3"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 35
+  },
+  {
+    "query": "stars quote week",
+    "ocr_text": "QUOTE OF THE WEEK STARS",
+    "relevant_ids": [
+      "postcard:006615691_4"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 36
+  },
+  {
+    "query": "california book",
+    "ocr_text": "CALIFORNIA D R R",
+    "relevant_ids": [
+      "postcard:002934679_4"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 37
+  },
+  {
+    "query": "meruar inpelidgtts ootils",
+    "ocr_text": "INPELIDGTTS OOTILS O MERUAR",
+    "relevant_ids": [
+      "postcard:007700092_0"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 38
+  },
+  {
+    "query": "friedman f9 friedman",
+    "ocr_text": "FRIEDMAN FRIEDMAN F9",
+    "relevant_ids": [
+      "postcard:009158475_4"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 39
+  },
+  {
+    "query": "weightlifting iocsanisted usa",
+    "ocr_text": "USA WEIGHTLIFTING IOCSANISTED",
+    "relevant_ids": [
+      "postcard:008635485_1"
+    ],
+    "query_type": "postcard_ocr",
+    "n_relevant": 1,
+    "manual_idx": 40
+  }
+]

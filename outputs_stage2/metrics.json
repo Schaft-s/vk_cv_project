@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "1": {
+      "all": {
+        "Recall@1": 0.1692,
+        "Recall@5": 0.3462,
+        "Recall@10": 0.4308,
+        "MRR@10": 0.2369,
+        "n_queries": 130
+      },
+      "sticker_label": {
+        "Recall@1": 0.1,
+        "Recall@5": 0.28,
+        "Recall@10": 0.36,
+        "MRR@10": 0.1691,
+        "n_queries": 100
+      },
+      "postcard_ocr": {
+        "Recall@1": 0.4,
+        "Recall@5": 0.5667,
+        "Recall@10": 0.6667,
+        "MRR@10": 0.4631,
+        "n_queries": 30
+      }
+    },
+    "2": {
+      "all": {
+        "Recall@1": 0.4154,
+        "Recall@5": 0.6462,
+        "Recall@10": 0.7,
+        "MRR@10": 0.5095,
+        "n_queries": 130
+      },
+      "sticker_label": {
+        "Recall@1": 0.25,
+        "Recall@5": 0.55,
+        "Recall@10": 0.61,
+        "MRR@10": 0.3707,
+        "n_queries": 100
+      },
+      "postcard_ocr": {
+        "Recall@1": 0.9667,
+        "Recall@5": 0.9667,
+        "Recall@10": 1.0,
+        "MRR@10": 0.9722,
+        "n_queries": 30
+      }
+    }
+  }
+}

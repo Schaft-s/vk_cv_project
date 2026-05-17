@@ -1,0 +1,1328 @@
+{
+  "variant": 2,
+  "top_k": 10,
+  "grids_dir": "outputs_stage2/manual_grids",
+  "next_idx": 12,
+  "records": [
+    {
+      "manual_idx": 1,
+      "query": "excited",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q01_excited.png",
+      "n_bad": 3,
+      "bad_ranks": [
+        3,
+        8,
+        9
+      ],
+      "precision_at_k": 0.7,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 2149,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:5971992544362368318",
+          "item_type": "sticker",
+          "score": 0.567127,
+          "caption": "A close-up of Anya Forger from Spy x Family with sparkly eyes and a wide, excited smile.",
+          "ocr_text": "e'Hawks",
+          "image_file": "collected_dataset/raw_images/stickers/5971992544362368318.webm",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:273008397874367917",
+          "item_type": "sticker",
+          "score": 0.56394,
+          "caption": "A green frog character with wide eyes is running forward with an excited expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/273008397874367917.gif",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:6185847366986237559",
+          "item_type": "sticker",
+          "score": 0.536575,
+          "caption": "A yellow cartoon dinosaur looks nervous and excited while riding a hoverboard toward a closed door.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6185847366986237559.webm",
+          "bad": true
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:1360886329340072544",
+          "item_type": "sticker",
+          "score": 0.536518,
+          "caption": "A blue cartoon character with a wide open mouth and one eye closed, appearing excited or surprised.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1360886329340072544.gif",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5103119054063796920",
+          "item_type": "sticker",
+          "score": 0.509946,
+          "caption": "A yellow dinosaur with big green eyes is smiling widely with drool coming out, looking excited and joyful.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5103119054063796920.webm",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:2193800188773011896",
+          "item_type": "sticker",
+          "score": 0.505874,
+          "caption": "A cute white cat wearing a gray bear hat with pink ears, looking excited and happy.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/2193800188773011896.gif",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:1833563040931381768",
+          "item_type": "sticker",
+          "score": 0.492355,
+          "caption": "A cute cartoon dog wearing a blue crown with wide eyes and an open mouth, looking excited and joyful.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1833563040931381768.png",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "postcard:005621099_4",
+          "item_type": "postcard",
+          "score": 0.475384,
+          "caption": "Three colorful cartoon worms with excited expressions battle in a dusty arena under a bright sun, with bold text reading",
+          "ocr_text": "WO RUMBLE",
+          "image_file": "collected_dataset/raw_images/postcards/005621099_4.png",
+          "bad": true
+        },
+        {
+          "rank": 9,
+          "item_id": "postcard:007727184_0",
+          "item_type": "postcard",
+          "score": 0.379113,
+          "caption": "A monochromatic poster features a large number 1 surrounded by distorted positive words like EXCELLENT, SUPERB, and AMAZ",
+          "ocr_text": "EXCELLENT 1 SLFLER SUPERB FANTASTICS NOGNIFICENT & CIOATLLS AMAZINGS MOONM",
+          "image_file": "collected_dataset/raw_images/postcards/007727184_0.png",
+          "bad": true
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:6089052878742227568",
+          "item_type": "sticker",
+          "score": 0.354064,
+          "caption": "A green cartoon dog with a red clown nose and angry expression.",
+          "ocr_text": "ge ejun.dago",
+          "image_file": "collected_dataset/raw_images/stickers/6089052878742227568.png",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 2,
+      "query": "dancing",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q02_dancing.png",
+      "n_bad": 2,
+      "bad_ranks": [
+        4,
+        10
+      ],
+      "precision_at_k": 0.8,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 653,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:5217660278455420714",
+          "item_type": "sticker",
+          "score": 0.621886,
+          "caption": "A raccoon is dancing with its paw raised, looking joyful and energetic.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5217660278455420714.webm",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:5855039412366217922",
+          "item_type": "sticker",
+          "score": 0.615123,
+          "caption": "A blurry circular sticker of a raccoon dancing with a happy expression.",
+          "ocr_text": "@STICKERS",
+          "image_file": "collected_dataset/raw_images/stickers/5855039412366217922.webm",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:6262714383797848344",
+          "item_type": "sticker",
+          "score": 0.603229,
+          "caption": "A green lizard is dancing with its arms raised and mouth open.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6262714383797848344.webm",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:3212654065896921380",
+          "item_type": "sticker",
+          "score": 0.60143,
+          "caption": "A cute cartoon character with a flower crown and a green skirt is dancing joyfully.",
+          "ocr_text": "@FarsiSticker",
+          "image_file": "collected_dataset/raw_images/stickers/3212654065896921380.gif",
+          "bad": true
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5168389994183656137",
+          "item_type": "sticker",
+          "score": 0.584317,
+          "caption": "A white cat is dancing energetically with its arms raised, appearing joyful and excited.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5168389994183656137.webm",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:6100327417002333017",
+          "item_type": "sticker",
+          "score": 0.56989,
+          "caption": "A cheerful anime girl with white hair and blue eyes is dancing with her fists raised.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6100327417002333017.webm",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:5458762214691322011",
+          "item_type": "sticker",
+          "score": 0.54254,
+          "caption": "A pug dog is shown in a dancing pose with its mouth open, appearing to be vibing or having a good time.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5458762214691322011.webm",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:6163215547921073879",
+          "item_type": "sticker",
+          "score": 0.523125,
+          "caption": "A retro-style sticker with 'HAPPY NEW YEAR' text overlaying a dancing person in 80s fashion.",
+          "ocr_text": "HAPPY NEW YEAR",
+          "image_file": "collected_dataset/raw_images/stickers/6163215547921073879.webm",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "postcard:000733851_3",
+          "item_type": "postcard",
+          "score": 0.373848,
+          "caption": "A minimalist postcard with a sage-green background and bold text reading 'KEEP CALM Hnd DANCE' in red and gray boxes.",
+          "ocr_text": "KEEP CALM Hnd DANCE",
+          "image_file": "collected_dataset/raw_images/postcards/000733851_3.png",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:6089052878742227568",
+          "item_type": "sticker",
+          "score": 0.345253,
+          "caption": "A green cartoon dog with a red clown nose and angry expression.",
+          "ocr_text": "ge ejun.dago",
+          "image_file": "collected_dataset/raw_images/stickers/6089052878742227568.png",
+          "bad": true
+        }
+      ]
+    },
+    {
+      "manual_idx": 3,
+      "query": "what?",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q03_what.png",
+      "n_bad": 4,
+      "bad_ranks": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "precision_at_k": 0.6,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 252,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:6089052878742227568",
+          "item_type": "sticker",
+          "score": 0.36499,
+          "caption": "A green cartoon dog with a red clown nose and angry expression.",
+          "ocr_text": "ge ejun.dago",
+          "image_file": "collected_dataset/raw_images/stickers/6089052878742227568.png",
+          "bad": true
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:5954169048559259089",
+          "item_type": "sticker",
+          "score": 0.361734,
+          "caption": "A character with white hair and a red horn is dragging a large, colorful bag, appearing burdened and tired.",
+          "ocr_text": "变 3动折属-2",
+          "image_file": "collected_dataset/raw_images/stickers/5954169048559259089.png",
+          "bad": true
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:5465545351031172527",
+          "item_type": "sticker",
+          "score": 0.312354,
+          "caption": "An anime girl with white hair and blue eyes looks confused, with a question mark above her head.",
+          "ocr_text": "?",
+          "image_file": "collected_dataset/raw_images/stickers/5465545351031172527.webm",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:6228698165504116822",
+          "item_type": "sticker",
+          "score": 0.303011,
+          "caption": "A chat message stating 'This is the protocol' with a timestamp and 29 days left.",
+          "ocr_text": "This is the protocol 2:33 pm • 29 days left",
+          "image_file": "collected_dataset/raw_images/stickers/6228698165504116822.png",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5391177180552106514",
+          "item_type": "sticker",
+          "score": 0.296816,
+          "caption": "A confused anime character with red eyes and blonde hair surrounded by question marks.",
+          "ocr_text": "?? ? ? ? ?",
+          "image_file": "collected_dataset/raw_images/stickers/5391177180552106514.png",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:5368496420334617570",
+          "item_type": "sticker",
+          "score": 0.286941,
+          "caption": "An anime girl with wide, spiraling eyes and a small open mouth, looking confused and startled.",
+          "ocr_text": "@fix_x_fox",
+          "image_file": "collected_dataset/raw_images/stickers/5368496420334617570.webm",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:645507140475158764",
+          "item_type": "sticker",
+          "score": 0.285778,
+          "caption": "A confused white duck looks at a math book with a question mark above its head.",
+          "ocr_text": "=2x =1+1",
+          "image_file": "collected_dataset/raw_images/stickers/645507140475158764.png",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "postcard:007727184_0",
+          "item_type": "postcard",
+          "score": 0.282589,
+          "caption": "A monochromatic poster features a large number 1 surrounded by distorted positive words like EXCELLENT, SUPERB, and AMAZ",
+          "ocr_text": "EXCELLENT 1 SLFLER SUPERB FANTASTICS NOGNIFICENT & CIOATLLS AMAZINGS MOONM",
+          "image_file": "collected_dataset/raw_images/postcards/007727184_0.png",
+          "bad": true
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:5792049065520794365",
+          "item_type": "sticker",
+          "score": 0.280657,
+          "caption": "A cute white cartoon character with pink cheeks and a pink dress is walking backwards with a shy expression.",
+          "ocr_text": "HangSeed",
+          "image_file": "collected_dataset/raw_images/stickers/5792049065520794365.gif",
+          "bad": true
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:5947465111416343448",
+          "item_type": "sticker",
+          "score": 0.280001,
+          "caption": "A cartoon character with half-closed eyes and a straight mouth, looking indifferent and tired.",
+          "ocr_text": "@ARC021",
+          "image_file": "collected_dataset/raw_images/stickers/5947465111416343448.gif",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 4,
+      "query": "thumbs up",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q04_thumbs_up.png",
+      "n_bad": 0,
+      "bad_ranks": [],
+      "precision_at_k": 1.0,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 6691,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:1001242763158618196",
+          "item_type": "sticker",
+          "score": 0.736371,
+          "caption": "A person gives a thumbs up with a face superimposed on the thumb, expressing approval.",
+          "ocr_text": "MEMEFUL.COM",
+          "image_file": "collected_dataset/raw_images/stickers/1001242763158618196.png",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:6196982121240726492",
+          "item_type": "sticker",
+          "score": 0.628128,
+          "caption": "A man with a wide smile gives a thumbs up gesture.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6196982121240726492.png",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:365630041922470423",
+          "item_type": "sticker",
+          "score": 0.623933,
+          "caption": "A cheerful cartoon character with a red and white cap gives a thumbs up with a big smile.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/365630041922470423.png",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:1269403972611867031",
+          "item_type": "sticker",
+          "score": 0.582637,
+          "caption": "A yellow Among Us character gives a thumbs up with a cheerful expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1269403972611867031.gif",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5917795060723747611",
+          "item_type": "sticker",
+          "score": 0.574912,
+          "caption": "A cute cartoon rabbit gives a thumbs up with a happy expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5917795060723747611.webm",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:1220028319907447601",
+          "item_type": "sticker",
+          "score": 0.565773,
+          "caption": "A yellow cartoon bear gives a thumbs up with a confident, slightly smug expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1220028319907447601.gif",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:64462283677368564",
+          "item_type": "sticker",
+          "score": 0.564535,
+          "caption": "A cartoon character winks and gives a thumbs up with a wide, mischievous grin.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/64462283677368564.png",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:5699587456249102344",
+          "item_type": "sticker",
+          "score": 0.563105,
+          "caption": "A cartoon dog gives a big thumbs up with a large hand, expressing approval and excitement.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5699587456249102344.gif",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:1194073003609032120",
+          "item_type": "sticker",
+          "score": 0.560663,
+          "caption": "A person gives a thumbs up with a face superimposed on the hand, and the word 'mantap' is displayed at the bottom.",
+          "ocr_text": "MEMEFUL.COM mantap",
+          "image_file": "collected_dataset/raw_images/stickers/1194073003609032120.png",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:1269403972611866955",
+          "item_type": "sticker",
+          "score": 0.558536,
+          "caption": "A cute white dog gives a big thumbs up with a joyful expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1269403972611866955.gif",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 5,
+      "query": "cute",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q05_cute.png",
+      "n_bad": 0,
+      "bad_ranks": [],
+      "precision_at_k": 1.0,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 9949,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:5440460933841299887",
+          "item_type": "sticker",
+          "score": 0.604448,
+          "caption": "A cute anime girl with blue eyes and light pink hair winks playfully.",
+          "ocr_text": "@FX_X_Fox",
+          "image_file": "collected_dataset/raw_images/stickers/5440460933841299887.webm",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:5893293483480846389",
+          "item_type": "sticker",
+          "score": 0.577009,
+          "caption": "Three cute rabbits are clapping their hands in celebration.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5893293483480846389.webm",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:3212654065896919669",
+          "item_type": "sticker",
+          "score": 0.575998,
+          "caption": "A cute white bear with brown ears lies down, looking sad and tired.",
+          "ocr_text": "@FarsiSTicker",
+          "image_file": "collected_dataset/raw_images/stickers/3212654065896919669.gif",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:5852839306778905989",
+          "item_type": "sticker",
+          "score": 0.55558,
+          "caption": "Two cute animals hugging in the rain, looking sad and downcast.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5852839306778905989.webm",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:575666406691967047",
+          "item_type": "sticker",
+          "score": 0.553792,
+          "caption": "A cute white cartoon character with rosy cheeks smiles while scratching its chest.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/575666406691967047.gif",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:586949487642018135",
+          "item_type": "sticker",
+          "score": 0.550162,
+          "caption": "A cute white round character with rosy cheeks and a gentle smile, sitting upright.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/586949487642018135.png",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:5924757030911871492",
+          "item_type": "sticker",
+          "score": 0.549003,
+          "caption": "A cute white character is running while holding a red heart in its hand.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5924757030911871492.gif",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:5836732294655642795",
+          "item_type": "sticker",
+          "score": 0.548713,
+          "caption": "A cute cartoon character with a big round head and a happy, content smile.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5836732294655642795.gif",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:2193800188773011871",
+          "item_type": "sticker",
+          "score": 0.545712,
+          "caption": "A cute white ghost with sparkles is happily twirling and smiling.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/2193800188773011871.gif",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:1017943490086044346",
+          "item_type": "sticker",
+          "score": 0.541604,
+          "caption": "A cute Pikachu with closed eyes and hearts around it, blowing a kiss.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1017943490086044346.png",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 6,
+      "query": "unbelievable",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q06_unbelievable.png",
+      "n_bad": 2,
+      "bad_ranks": [
+        7,
+        9
+      ],
+      "precision_at_k": 0.8,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 255,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "postcard:007727184_0",
+          "item_type": "postcard",
+          "score": 0.346665,
+          "caption": "A monochromatic poster features a large number 1 surrounded by distorted positive words like EXCELLENT, SUPERB, and AMAZ",
+          "ocr_text": "EXCELLENT 1 SLFLER SUPERB FANTASTICS NOGNIFICENT & CIOATLLS AMAZINGS MOONM",
+          "image_file": "collected_dataset/raw_images/postcards/007727184_0.png",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:5368496420334617570",
+          "item_type": "sticker",
+          "score": 0.336416,
+          "caption": "An anime girl with wide, spiraling eyes and a small open mouth, looking confused and startled.",
+          "ocr_text": "@fix_x_fox",
+          "image_file": "collected_dataset/raw_images/stickers/5368496420334617570.webm",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:5784894547653824381",
+          "item_type": "sticker",
+          "score": 0.326714,
+          "caption": "A cartoon character with bulging eyes and an open mouth looks shocked and surprised.",
+          "ocr_text": "@HAWKS",
+          "image_file": "collected_dataset/raw_images/stickers/5784894547653824381.png",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:5143519019688526124",
+          "item_type": "sticker",
+          "score": 0.325296,
+          "caption": "A bald man with a goofy expression and text overlay saying 'It's going parabolic'.",
+          "ocr_text": "It's going parabolic",
+          "image_file": "collected_dataset/raw_images/stickers/5143519019688526124.png",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5368403447177560301",
+          "item_type": "sticker",
+          "score": 0.320171,
+          "caption": "An anime girl with wide eyes and tears, looking shocked and dizzy, framed by a pink and orange border.",
+          "ocr_text": "@fix_x_fox",
+          "image_file": "collected_dataset/raw_images/stickers/5368403447177560301.webm",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:4929254800782000444",
+          "item_type": "sticker",
+          "score": 0.312665,
+          "caption": "A person with wide eyes and hand over mouth, expressing shock or disbelief.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/4929254800782000444.png",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:6228698165504116822",
+          "item_type": "sticker",
+          "score": 0.30988,
+          "caption": "A chat message stating 'This is the protocol' with a timestamp and 29 days left.",
+          "ocr_text": "This is the protocol 2:33 pm • 29 days left",
+          "image_file": "collected_dataset/raw_images/stickers/6228698165504116822.png",
+          "bad": true
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:5771429026316946249",
+          "item_type": "sticker",
+          "score": 0.307706,
+          "caption": "A cat with wide eyes and an open mouth is shown with the text 'I am beyond the point of no return' above it.",
+          "ocr_text": "I am beyond the point of no return @phiangloveketo",
+          "image_file": "collected_dataset/raw_images/stickers/5771429026316946249.webm",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:5920439850045018016",
+          "item_type": "sticker",
+          "score": 0.306686,
+          "caption": "An anime character with dark hair and blue eyes gives a deadpan nod, showing approval.",
+          "ocr_text": "@HAWKS",
+          "image_file": "collected_dataset/raw_images/stickers/5920439850045018016.webm",
+          "bad": true
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:5391177180552106514",
+          "item_type": "sticker",
+          "score": 0.306289,
+          "caption": "A confused anime character with red eyes and blonde hair surrounded by question marks.",
+          "ocr_text": "?? ? ? ? ?",
+          "image_file": "collected_dataset/raw_images/stickers/5391177180552106514.png",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 7,
+      "query": "happy",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q07_happy.png",
+      "n_bad": 0,
+      "bad_ranks": [],
+      "precision_at_k": 1.0,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 9766,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:5855039412366217922",
+          "item_type": "sticker",
+          "score": 0.535405,
+          "caption": "A blurry circular sticker of a raccoon dancing with a happy expression.",
+          "ocr_text": "@STICKERS",
+          "image_file": "collected_dataset/raw_images/stickers/5855039412366217922.webm",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "postcard:000511611_2",
+          "item_type": "postcard",
+          "score": 0.49852,
+          "caption": "A winter scene with snow-covered mountains, evergreen trees, and cabins, featuring '20 HAPPY February' in bold text.",
+          "ocr_text": "20 HAPPY February",
+          "image_file": "collected_dataset/raw_images/postcards/000511611_2.png",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:2157482469304041485",
+          "item_type": "sticker",
+          "score": 0.497745,
+          "caption": "A happy white cat with a big smile is holding a small fish.",
+          "ocr_text": "ふふふ",
+          "image_file": "collected_dataset/raw_images/stickers/2157482469304041485.gif",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:5996599923829639470",
+          "item_type": "sticker",
+          "score": 0.488301,
+          "caption": "A cute white blob character with a happy expression and Chinese text encouraging a purchase.",
+          "ocr_text": "買！ 發出有錢人的聲音",
+          "image_file": "collected_dataset/raw_images/stickers/5996599923829639470.png",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5451849821310693879",
+          "item_type": "sticker",
+          "score": 0.485068,
+          "caption": "A happy anime character with pink and green hair smiles with food on her face after eating a lot.",
+          "ocr_text": "@Fx_x_Fox",
+          "image_file": "collected_dataset/raw_images/stickers/5451849821310693879.webm",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:5041849374196368231",
+          "item_type": "sticker",
+          "score": 0.480784,
+          "caption": "A cute white bear with pom-poms is cheering with a happy expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5041849374196368231.webm",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:5062125214721114434",
+          "item_type": "sticker",
+          "score": 0.477924,
+          "caption": "A green frog character in a blue shirt is hugging itself with a happy expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5062125214721114434.png",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:6087079594672785278",
+          "item_type": "sticker",
+          "score": 0.475271,
+          "caption": "A cute grey cat holds a four-leaf clover with a happy expression, surrounded by floating leaves.",
+          "ocr_text": "@Sigilo_packs",
+          "image_file": "collected_dataset/raw_images/stickers/6087079594672785278.png",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:1833563040931381762",
+          "item_type": "sticker",
+          "score": 0.474051,
+          "caption": "A happy cartoon cat is stuffing its mouth with colorful candies.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1833563040931381762.png",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:1630841254575080060",
+          "item_type": "sticker",
+          "score": 0.467627,
+          "caption": "A cute white cartoon character with pink cheeks blows a kiss with a happy expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1630841254575080060.gif",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 8,
+      "query": "speechless",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q08_speechless.png",
+      "n_bad": 0,
+      "bad_ranks": [],
+      "precision_at_k": 1.0,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 244,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:5407007274658960437",
+          "item_type": "sticker",
+          "score": 0.639666,
+          "caption": "A character with blue hair and a mask stands with arms crossed, looking speechless with a speech bubble containing three",
+          "ocr_text": "…",
+          "image_file": "collected_dataset/raw_images/stickers/5407007274658960437.png",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:5985524770836320062",
+          "item_type": "sticker",
+          "score": 0.607016,
+          "caption": "A child with large, wide eyes and a blank expression, wearing a pink shirt, looks directly at the camera with a confused",
+          "ocr_text": "@ARC021",
+          "image_file": "collected_dataset/raw_images/stickers/5985524770836320062.webm",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:4929254800782000444",
+          "item_type": "sticker",
+          "score": 0.403366,
+          "caption": "A person with wide eyes and hand over mouth, expressing shock or disbelief.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/4929254800782000444.png",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:6267318348220994039",
+          "item_type": "sticker",
+          "score": 0.365252,
+          "caption": "A yellow emoji with a straight face, showing no clear emotion.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6267318348220994039.png",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5947465111416343448",
+          "item_type": "sticker",
+          "score": 0.354014,
+          "caption": "A cartoon character with half-closed eyes and a straight mouth, looking indifferent and tired.",
+          "ocr_text": "@ARC021",
+          "image_file": "collected_dataset/raw_images/stickers/5947465111416343448.gif",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:5368496420334617570",
+          "item_type": "sticker",
+          "score": 0.349253,
+          "caption": "An anime girl with wide, spiraling eyes and a small open mouth, looking confused and startled.",
+          "ocr_text": "@fix_x_fox",
+          "image_file": "collected_dataset/raw_images/stickers/5368496420334617570.webm",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:5920439850045018016",
+          "item_type": "sticker",
+          "score": 0.33807,
+          "caption": "An anime character with dark hair and blue eyes gives a deadpan nod, showing approval.",
+          "ocr_text": "@HAWKS",
+          "image_file": "collected_dataset/raw_images/stickers/5920439850045018016.webm",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:5784894547653824381",
+          "item_type": "sticker",
+          "score": 0.337851,
+          "caption": "A cartoon character with bulging eyes and an open mouth looks shocked and surprised.",
+          "ocr_text": "@HAWKS",
+          "image_file": "collected_dataset/raw_images/stickers/5784894547653824381.png",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:5307796661152533370",
+          "item_type": "sticker",
+          "score": 0.333486,
+          "caption": "An anime character with messy dark hair and a white fleece jacket looks down with a blank, expressionless face and a spe",
+          "ocr_text": "....",
+          "image_file": "collected_dataset/raw_images/stickers/5307796661152533370.png",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:5771429026316946249",
+          "item_type": "sticker",
+          "score": 0.330249,
+          "caption": "A cat with wide eyes and an open mouth is shown with the text 'I am beyond the point of no return' above it.",
+          "ocr_text": "I am beyond the point of no return @phiangloveketo",
+          "image_file": "collected_dataset/raw_images/stickers/5771429026316946249.webm",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 9,
+      "query": "hehehe",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q09_hehehe.png",
+      "n_bad": 6,
+      "bad_ranks": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "precision_at_k": 0.4,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 287,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:6089052878742227568",
+          "item_type": "sticker",
+          "score": 0.323245,
+          "caption": "A green cartoon dog with a red clown nose and angry expression.",
+          "ocr_text": "ge ejun.dago",
+          "image_file": "collected_dataset/raw_images/stickers/6089052878742227568.png",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:5465545351031172527",
+          "item_type": "sticker",
+          "score": 0.226455,
+          "caption": "An anime girl with white hair and blue eyes looks confused, with a question mark above her head.",
+          "ocr_text": "?",
+          "image_file": "collected_dataset/raw_images/stickers/5465545351031172527.webm",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:5391177180552106514",
+          "item_type": "sticker",
+          "score": 0.213668,
+          "caption": "A confused anime character with red eyes and blonde hair surrounded by question marks.",
+          "ocr_text": "?? ? ? ? ?",
+          "image_file": "collected_dataset/raw_images/stickers/5391177180552106514.png",
+          "bad": true
+        },
+        {
+          "rank": 4,
+          "item_id": "postcard:006235802_0",
+          "item_type": "postcard",
+          "score": 0.210509,
+          "caption": "Two overlapping coral pink heart-shaped speech bubbles feature a heartbeat line and jumbled text on a light blue backgro",
+          "ocr_text": "FOP LEALTNI",
+          "image_file": "collected_dataset/raw_images/postcards/006235802_0.png",
+          "bad": true
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5792049065520794365",
+          "item_type": "sticker",
+          "score": 0.209067,
+          "caption": "A cute white cartoon character with pink cheeks and a pink dress is walking backwards with a shy expression.",
+          "ocr_text": "HangSeed",
+          "image_file": "collected_dataset/raw_images/stickers/5792049065520794365.gif",
+          "bad": true
+        },
+        {
+          "rank": 6,
+          "item_id": "postcard:001014217_4",
+          "item_type": "postcard",
+          "score": 0.207924,
+          "caption": "White feathers with text 'Asbestos News ROUNDUP' and a red 'Q' in the upper right corner.",
+          "ocr_text": "Asbestos News ROUNDUP Q",
+          "image_file": "collected_dataset/raw_images/postcards/001014217_4.png",
+          "bad": true
+        },
+        {
+          "rank": 7,
+          "item_id": "postcard:008632382_1",
+          "item_type": "postcard",
+          "score": 0.207687,
+          "caption": "A solid emerald green background features three lines of bold, white, uppercase text centered vertically in a modern san",
+          "ocr_text": "GUÍDAALPASSAGGIO LBROTBETANO DELMORT",
+          "image_file": "collected_dataset/raw_images/postcards/008632382_1.png",
+          "bad": true
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:6228698165504116822",
+          "item_type": "sticker",
+          "score": 0.20686,
+          "caption": "A chat message stating 'This is the protocol' with a timestamp and 29 days left.",
+          "ocr_text": "This is the protocol 2:33 pm • 29 days left",
+          "image_file": "collected_dataset/raw_images/stickers/6228698165504116822.png",
+          "bad": true
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:5368496420334617570",
+          "item_type": "sticker",
+          "score": 0.206489,
+          "caption": "An anime girl with wide, spiraling eyes and a small open mouth, looking confused and startled.",
+          "ocr_text": "@fix_x_fox",
+          "image_file": "collected_dataset/raw_images/stickers/5368496420334617570.webm",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:5407007274658960437",
+          "item_type": "sticker",
+          "score": 0.206129,
+          "caption": "A character with blue hair and a mask stands with arms crossed, looking speechless with a speech bubble containing three",
+          "ocr_text": "…",
+          "image_file": "collected_dataset/raw_images/stickers/5407007274658960437.png",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 10,
+      "query": "sweating",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q10_sweating.png",
+      "n_bad": 0,
+      "bad_ranks": [],
+      "precision_at_k": 1.0,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 246,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:1360886329340072538",
+          "item_type": "sticker",
+          "score": 0.611415,
+          "caption": "A blue cat-like character with wide eyes and a nervous expression, sweating and shivering.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1360886329340072538.gif",
+          "bad": false
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:4938678500195304002",
+          "item_type": "sticker",
+          "score": 0.587866,
+          "caption": "A character with blue hair and green eyes looks terrified, sweating and shaking with hands raised in fear.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/4938678500195304002.png",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:4940956941691126503",
+          "item_type": "sticker",
+          "score": 0.542214,
+          "caption": "A shocked anime girl with pink hair and wide eyes, wearing a black and gold outfit, sweating in surprise.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/4940956941691126503.png",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "sticker:6330054437297456413",
+          "item_type": "sticker",
+          "score": 0.433658,
+          "caption": "A man with sweat dripping down his face looks nervous and stressed.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6330054437297456413.webm",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:331131228218459321",
+          "item_type": "sticker",
+          "score": 0.363885,
+          "caption": "A red, hand-drawn style text that says 'SWEE' on a white background.",
+          "ocr_text": "SWEE",
+          "image_file": "collected_dataset/raw_images/stickers/331131228218459321.png",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:6336920771448800414",
+          "item_type": "sticker",
+          "score": 0.348711,
+          "caption": "A panda-faced character is wiping sweat from its face, looking stressed or anxious.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6336920771448800414.webm",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:1833563040931381721",
+          "item_type": "sticker",
+          "score": 0.337059,
+          "caption": "A stressed cartoon cat with sweat drops on its forehead and a towel on its head.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/1833563040931381721.png",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:6141056016344680899",
+          "item_type": "sticker",
+          "score": 0.336441,
+          "caption": "A character with dark hair and green highlights is lying face down, sweating, with steam rising above their head, indica",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/6141056016344680899.png",
+          "bad": false
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:5260334510867763449",
+          "item_type": "sticker",
+          "score": 0.324959,
+          "caption": "A character with closed eyes, a small smile, and sweat drops, indicating nervousness or embarrassment.",
+          "ocr_text": "@FIX_X_FOX",
+          "image_file": "collected_dataset/raw_images/stickers/5260334510867763449.webm",
+          "bad": false
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:5999165891911094071",
+          "item_type": "sticker",
+          "score": 0.32105,
+          "caption": "An anime character with wide eyes and sweat drops, showing a nervous or anxious expression.",
+          "ocr_text": "",
+          "image_file": "collected_dataset/raw_images/stickers/5999165891911094071.png",
+          "bad": false
+        }
+      ]
+    },
+    {
+      "manual_idx": 11,
+      "query": "you got it",
+      "query_type": "sticker_label",
+      "grid_path": "outputs_stage2/manual_grids/q11_you_got_it.png",
+      "skipped": true,
+      "judged": false
+    },
+    {
+      "manual_idx": 12,
+      "query": "lmao",
+      "query_type": "sticker_label",
+      "ocr_text": null,
+      "grid_path": "outputs_stage2/manual_grids/q12_lmao.png",
+      "n_bad": 4,
+      "bad_ranks": [
+        1,
+        8,
+        9,
+        10
+      ],
+      "precision_at_k": 0.6,
+      "judged": true,
+      "skipped": false,
+      "latency_ms": 291,
+      "retrieved": [
+        {
+          "rank": 1,
+          "item_id": "sticker:6089052878742227568",
+          "item_type": "sticker",
+          "score": 0.40151,
+          "caption": "A green cartoon dog with a red clown nose and angry expression.",
+          "ocr_text": "ge ejun.dago",
+          "image_file": "collected_dataset/raw_images/stickers/6089052878742227568.png",
+          "bad": true
+        },
+        {
+          "rank": 2,
+          "item_id": "sticker:1001242763158618196",
+          "item_type": "sticker",
+          "score": 0.38647,
+          "caption": "A person gives a thumbs up with a face superimposed on the thumb, expressing approval.",
+          "ocr_text": "MEMEFUL.COM",
+          "image_file": "collected_dataset/raw_images/stickers/1001242763158618196.png",
+          "bad": false
+        },
+        {
+          "rank": 3,
+          "item_id": "sticker:6228698165504116822",
+          "item_type": "sticker",
+          "score": 0.281248,
+          "caption": "A chat message stating 'This is the protocol' with a timestamp and 29 days left.",
+          "ocr_text": "This is the protocol 2:33 pm • 29 days left",
+          "image_file": "collected_dataset/raw_images/stickers/6228698165504116822.png",
+          "bad": false
+        },
+        {
+          "rank": 4,
+          "item_id": "postcard:007727184_0",
+          "item_type": "postcard",
+          "score": 0.275256,
+          "caption": "A monochromatic poster features a large number 1 surrounded by distorted positive words like EXCELLENT, SUPERB, and AMAZ",
+          "ocr_text": "EXCELLENT 1 SLFLER SUPERB FANTASTICS NOGNIFICENT & CIOATLLS AMAZINGS MOONM",
+          "image_file": "collected_dataset/raw_images/postcards/007727184_0.png",
+          "bad": false
+        },
+        {
+          "rank": 5,
+          "item_id": "sticker:5947465111416343448",
+          "item_type": "sticker",
+          "score": 0.271779,
+          "caption": "A cartoon character with half-closed eyes and a straight mouth, looking indifferent and tired.",
+          "ocr_text": "@ARC021",
+          "image_file": "collected_dataset/raw_images/stickers/5947465111416343448.gif",
+          "bad": false
+        },
+        {
+          "rank": 6,
+          "item_id": "sticker:6167826616220126476",
+          "item_type": "sticker",
+          "score": 0.270345,
+          "caption": "A chat card with the name Sanya and the text 'Maybe it's me' followed by a laughing emoji.",
+          "ocr_text": "Sanya Maybe it's me😂",
+          "image_file": "collected_dataset/raw_images/stickers/6167826616220126476.png",
+          "bad": false
+        },
+        {
+          "rank": 7,
+          "item_id": "sticker:5893267679317332411",
+          "item_type": "sticker",
+          "score": 0.267864,
+          "caption": "A chat screenshot shows rules for a group, including using 'noot' instead of 'gm' and banning anime.",
+          "ocr_text": "KP admin Rule number 1: We noot instead of gm 12:54 2: Follow number 1 12:54 3: ",
+          "image_file": "collected_dataset/raw_images/stickers/5893267679317332411.png",
+          "bad": false
+        },
+        {
+          "rank": 8,
+          "item_id": "sticker:5792049065520794365",
+          "item_type": "sticker",
+          "score": 0.267821,
+          "caption": "A cute white cartoon character with pink cheeks and a pink dress is walking backwards with a shy expression.",
+          "ocr_text": "HangSeed",
+          "image_file": "collected_dataset/raw_images/stickers/5792049065520794365.gif",
+          "bad": true
+        },
+        {
+          "rank": 9,
+          "item_id": "sticker:5861775544583980877",
+          "item_type": "sticker",
+          "score": 0.267076,
+          "caption": "A cute white cat bear character laughing with its head tilted back and eyes closed.",
+          "ocr_text": "@HangSeed",
+          "image_file": "collected_dataset/raw_images/stickers/5861775544583980877.gif",
+          "bad": true
+        },
+        {
+          "rank": 10,
+          "item_id": "sticker:1592756632805186118",
+          "item_type": "sticker",
+          "score": 0.266472,
+          "caption": "A cute white cartoon character with rosy cheeks is scratching its armpit, looking frustrated.",
+          "ocr_text": "@susumut",
+          "image_file": "collected_dataset/raw_images/stickers/1592756632805186118.gif",
+          "bad": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "overall": {
+      "n": 11,
+      "precision@k": 0.8091,
+      "avg_bad": 1.91,
+      "all_relevant": 5,
+      "skipped": 1,
+      "top_k": 10
+    },
+    "by_type": {
+      "sticker_label": {
+        "n": 11,
+        "precision@k": 0.8091,
+        "avg_bad": 1.91,
+        "all_relevant": 5
+      }
+    }
+  },
+  "finished": false,
+  "updated_at": "2026-05-17T12:14:09.773368+00:00"
+}

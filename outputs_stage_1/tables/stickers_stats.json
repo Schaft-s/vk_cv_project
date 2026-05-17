@@ -1,0 +1,7 @@
+{
+  "n_rows": 1115,
+  "n_unique_stickers": 1115,
+  "avg_queries_per_sticker": 7.337219730941704,
+  "median_queries_per_sticker": 7.0,
+  "pct_empty_queries": 0.0
+}

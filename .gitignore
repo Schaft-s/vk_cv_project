@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+collected_dataset/manifests/
+collected_dataset/raw_images/
+collected_dataset/sources/
+collected_dataset/llm_json/
+
+*.json.bak
+stage_2/qdrant_local/
+indices/
+manual_grids/
+demo_search/

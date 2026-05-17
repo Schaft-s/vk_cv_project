@@ -1,0 +1,8 @@
+key,count
+ALL:yes,1200
+postcard:yes,1200
+ALL:uncertain,1121
+sticker:uncertain,1115
+ALL:no,794
+postcard:no,794
+postcard:uncertain,6

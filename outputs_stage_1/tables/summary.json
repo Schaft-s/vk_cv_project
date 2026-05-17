@@ -1,0 +1,14 @@
+{
+  "n_total": 3115,
+  "by_type": {
+    "sticker": 1115,
+    "postcard": 2000
+  },
+  "has_text_rate_all": 0.723274478330658,
+  "embed_img_rate_all": 0.9008025682182985,
+  "embed_txt_rate_all": 1.0,
+  "llm_error_rate_all": 0.0,
+  "embed_error_rate_all": 0.09919743178170144,
+  "caption_len_mean": 112.70722311396469,
+  "ocr_len_mean": 27.01642254771416
+}

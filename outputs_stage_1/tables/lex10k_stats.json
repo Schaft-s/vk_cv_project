@@ -1,0 +1,15 @@
+{
+  "dataset": "X-ART/LeX-10K",
+  "split": "train",
+  "streaming": true,
+  "max_rows_scanned": 1000,
+  "n_processed": 1000,
+  "pct_with_ocr": 1.0,
+  "pct_greeting_like": 0.005,
+  "caption_len_mean": 1277.158,
+  "caption_len_median": 1275.0,
+  "post_aligned_len_mean": 1159.462,
+  "ocr_boxes_mean_on_ocr": 3.885,
+  "ocr_text_len_mean_on_ocr": 25.635,
+  "ocr_conf_mean": 0.9409878090541796
+}
